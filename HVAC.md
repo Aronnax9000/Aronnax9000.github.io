@@ -1,13 +1,20 @@
 # The HVAC Tech of the Trailer Park
 
-I hate to be bearer of bad news  
-but your trailer's AC uses R-22  
-I got an old bottle worth its weight in gold  
-though it'll tear a new one in the ozone hole  
+I hate to be bearer  
+of bad news  
+but your trailer's AC  
+uses R-22  
+I got an old bottle  
+worth its weight in gold  
+though it'll tear a new one  
+in the ozone hole  
 
-I won't risk fixing it during the day  
-cause we might get busted by the EPA  
-so I'll come sometime after dark,   
+I won't risk fixing it  
+during the day  
+cause we might get busted  
+by the EPA 
+so I'll come sometime  
+after dark, cos I'm the. 
 HVAC Tech of the Trailer Park
 
 Your shower drain's clogged  
