@@ -10,10 +10,14 @@ cause we might get busted by the EPA
 so I'll come sometime after dark,   
 HVAC Tech of the Trailer Park
 
-Your shower drain's clogged and so is the loo  
-I ain't seen the like since Twenty-Ought-Two  
-My snake took the hair out along with the lime  
-I found an old ring that wasn't there last time  
+Your shower drain's clogged  
+and so is the loo  
+I ain't seen the like since  
+Twenty-Ought-Two  
+My snake took the hair out  
+along with the lime  
+I found an old ring  
+that wasn't there last time  
 
 I know hot water isn't just for fun  
 it's a high mark for civilization  
